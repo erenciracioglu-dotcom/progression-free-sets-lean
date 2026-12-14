@@ -2,6 +2,8 @@
 
 **Status: computer-verified in Lean 4; not yet reviewed by a human expert.**
 
+Archived version v1.0: [doi.org/10.5281/zenodo.25213600](https://doi.org/10.5281/zenodo.25213600)
+
 ## The result
 
 Main theorem `ShiftRoth.interval` in `AEInterval.lean`:
