@@ -2,7 +2,7 @@
 
 **Status: every theorem below is computer-verified in Lean 4 and was rebuilt independently. None has yet been reviewed by a human expert.**
 
-Archived versions: v1.0 (exponent 2/11 only), [doi.org/10.5281/zenodo.25213600](https://doi.org/10.5281/zenodo.25213600). v2.0 adds everything below.
+Archived on Zenodo. All versions (always resolves to the latest): [doi.org/10.5281/zenodo.25213599](https://doi.org/10.5281/zenodo.25213599). v2.0 (everything below): [10.5281/zenodo.25229180](https://doi.org/10.5281/zenodo.25229180). v1.0 (exponent 2/11 only): [10.5281/zenodo.25213600](https://doi.org/10.5281/zenodo.25213600).
 
 Notation: r_k(N) is the largest size of a subset of {1, …, N} with no nonconstant k-term arithmetic progression. All logarithms are natural.
 
